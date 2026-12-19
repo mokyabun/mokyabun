@@ -1,6 +1,6 @@
 # mokyabun
 
-Software student at [Soongsil University](https://sw.ssu.ac.kr), Seoul.
+Software student at [Soongsil University]([https://sw.ssu.ac.kr](https://ai.ssu.ac.kr/department/ai_software)), Seoul.
 I build web apps end to end and run the infrastructure they live on.
 
 - **Web:** TypeScript, Svelte, React, Tailwind CSS
